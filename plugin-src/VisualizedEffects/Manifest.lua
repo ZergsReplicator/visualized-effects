@@ -63,7 +63,7 @@ return {
 		["Bundled/VisualizedEffects/Water/Waterfall"] = 711251245,
 		["Bundled/VisualizedEffects/Weather"] = 3000542288,
 		["Bundled/VisualizedEffects/Weather/Director"] = 2262137878,
-		["About"] = 370988813,
+		["About"] = 3764932523,
 		["BuildCommands"] = 2632554013,
 		["BuildDraft"] = 3052434628,
 		["BuildEngine"] = 2019692074,

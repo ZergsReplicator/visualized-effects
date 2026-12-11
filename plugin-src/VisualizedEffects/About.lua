@@ -16,5 +16,5 @@ return {
 	-- https://github.com/<you>/<repo>
 	GitHub = "https://github.com/ZergsReplicator/visualized-effects",
 	-- The plugin's Creator Store page: https://create.roblox.com/store/asset/<id>
-	CreatorStore = "",
+	CreatorStore = "https://create.roblox.com/store/asset/82196746882379",
 }

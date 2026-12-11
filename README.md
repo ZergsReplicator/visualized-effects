@@ -14,7 +14,7 @@ Every change is one Ctrl+Z step, and the plugin works in Team Create.
 
 ## Install
 
-**From the Creator Store** (recommended): search for *Visualized Effects* in Studio's Toolbox (Plugins) and click **Install**, or open the plugin's Creator Store page.
+**From the Creator Store** (recommended): open the plugin's [Creator Store page](https://create.roblox.com/store/asset/82196746882379) and click **Get**, or search for *Visualized Effects* in Studio's Toolbox (Plugins) and click **Install**.
 
 **From GitHub**: download `VisualizedEffects.rbxmx` from the [latest release](https://github.com/ZergsReplicator/visualized-effects/releases/latest) and put it in your local plugins folder:
 
