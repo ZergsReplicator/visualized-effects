@@ -1,0 +1,10 @@
+# Build output (attach dist/VisualizedEffects.rbxmx to GitHub Releases instead)
+dist/
+
+# Studio lock and backup files
+*.rbxl.lock
+*.rbxlx.lock
+
+# OS clutter
+.DS_Store
+Thumbs.db

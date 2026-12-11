@@ -1,0 +1,5 @@
+# Keep LF line endings everywhere: Studio stores scripts with LF, and the plugin's
+# file fingerprints (Manifest.lua) are taken from the exact text.
+* text=auto eol=lf
+*.rbxm binary
+*.rbxl binary
