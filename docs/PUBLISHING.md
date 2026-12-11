@@ -51,7 +51,13 @@ git push -u origin main
 1. Run `.\build.ps1` (if you haven't) so `dist\VisualizedEffects.rbxmx` is up to date.
 2. Open any place in Studio. In the Explorer, right-click **ServerStorage** > **Insert from File...** and pick `dist\VisualizedEffects.rbxmx`. A Script called **VisualizedEffects** appears.
 3. Select that Script, then in Studio's **Plugins** menu choose **Publish as Plugin**.
-4. In the Asset Configuration window: click the puzzle-piece picture to upload a 512×512 icon (optional), fill in **Name** (Visualized Effects) and **Description** (paste the first lines of the README, plus "Free and open source: <your GitHub link>"), choose yourself or your group as **Creator**, and click **Submit**.
+4. In the Asset Configuration window: click the puzzle-piece picture to upload a 512×512 icon (optional), fill in **Name** (Visualized Effects) and **Description**, choose yourself or your group as **Creator**, and click **Submit**.
+
+   **Roblox filters descriptions.** Mentioning other websites (like GitHub), usernames with slashes, brackets or lots of numbers can get the whole description replaced with `####`. Keep it plain; this one is safe:
+
+   > A free plugin with three tools for building better places. Effects: snow, rain, storms with lightning, fog, falling leaves, water and particles, with a live preview. Materials: paint materials and textures onto parts with a click. Building: lots of shapes you can place, move, resize and turn before building them, plus tools to fill, copy, paste and stack parts, gradients and terrain building. Every change can be undone. Click the Help button inside the plugin for a guide and answers to common questions.
+
+   The GitHub link lives in the plugin's Help window instead (text inside plugins isn't filtered).
 5. Delete the Script from ServerStorage afterwards (it was only there to publish it).
 6. Make it public: on the Creator Hub (create.roblox.com) go to **Creations > Development Items > Plugins**, open the plugin, and in **Distribution** turn on **Distribute on Creator Store**. Leave the price as **Free**. Click **Save Changes**.
 7. Copy the plugin's Creator Store link into `About.lua` (`CreatorStore`) and the README, rebuild, and publish the update (section 5).
